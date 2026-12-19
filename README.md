@@ -38,7 +38,7 @@ https://www.kaggle.com/datasets/vivek468/superstore-dataset-final
 
 Project Status
 
-Dashboard and SQL analysis completed. Documentation and GitHub repository setup in progress.
+Dashboard and SQL analysis completed. Documentation and GitHub repository published.
 ## Dashboard Preview
 
 ![Retail Intelligence Dashboard](retail_dashboard.jpeg)
