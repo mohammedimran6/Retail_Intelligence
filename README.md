@@ -42,3 +42,17 @@ Dashboard and SQL analysis completed. Documentation and GitHub repository publis
 ## Dashboard Preview
 
 ![Retail Intelligence Dashboard](retail_dashboard.jpeg)
+Business Insights
+
+This project helps retail businesses:
+
+- Compare sales and profitability across regions.
+- Identify profitable and loss-making product categories.
+- Examine monthly sales trends.
+- Understand the relationship between discounts and profitability.
+- Compare customer segment performance.
+- Detect products with potential profitability risks using rule-based thresholds.
+
+Business Value
+
+Transforms raw retail transaction data into actionable business insights to support better pricing, product and regional decisions.
